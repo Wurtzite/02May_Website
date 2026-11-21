@@ -41,6 +41,6 @@ This course builds the skills to design and deliver public health teaching and t
 | Topic/Instructional Analysis of Module Concepts | Oct 11, 2026 | DrPH F20 | *To be added* |
 | Draft Teaching Philosophy Statement | Oct 18, 2026 | DrPH F20 | *To be added* |
 | In-Person Public Health Teaching/Training Project | Nov 8, 2026 | DrPH F19 | [Assessment (PDF)](in-person-training-assessment.pdf)<br>[Handout (PDF)](in-person-training-handout.pdf)<br>[Presentation with speaker notes (PDF)](in-person-training-presentation.pdf) |
-| Synchronous Distance Public Health Teaching/Training Project | Nov 22, 2026 | DrPH F19 | *To be added* |
+| Synchronous Distance Public Health Teaching/Training Project | Nov 22, 2026 | DrPH F19 | [Outline and run of show (PDF)](synchronous-training-outline.pdf)<br>[Checklist handout (PDF)](synchronous-training-checklist.pdf)<br>[Presentation with speaker notes (PDF)](synchronous-training-presentation.pdf)<br>[Pre/post-test (Microsoft Forms)](https://forms.cloud.microsoft/r/6AXmj3gnaJ) |
 | Teaching Philosophy Statement | Dec 6, 2026 | DrPH F20 | *To be added* |
 | Asynchronous (Fully Online) Public Health Teaching/Training Project | Dec 13, 2026 | DrPH F19 | *To be added* |

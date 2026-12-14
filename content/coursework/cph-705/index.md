@@ -43,7 +43,7 @@ This course builds the skills to design and deliver public health teaching and t
 | In-Person Public Health Teaching/Training Project | Nov 8, 2026 | DrPH F19 | [Assessment (PDF)](in-person-training-assessment.pdf)<br>[Handout (PDF)](in-person-training-handout.pdf)<br>[Presentation with speaker notes (PDF)](in-person-training-presentation.pdf) |
 | Synchronous Distance Public Health Teaching/Training Project | Nov 22, 2026 | DrPH F19 | [Outline and run of show (PDF)](synchronous-training-outline.pdf)<br>[Checklist handout (PDF)](synchronous-training-checklist.pdf)<br>[Presentation with speaker notes (PDF)](synchronous-training-presentation.pdf)<br>[Pre/post-test (Microsoft Forms)](https://forms.cloud.microsoft/r/6AXmj3gnaJ)<br>[Presentation, in-page viewer](#synchronous-training-presentation) |
 | Teaching Philosophy Statement | Dec 6, 2026 | DrPH F20 | *To be added* |
-| Asynchronous (Fully Online) Public Health Teaching/Training Project | Dec 13, 2026 | DrPH F19 | [FAQ handout (PDF)](async-training-faq-handout.pdf)<br>[Assessment (PDF)](async-training-assessment.pdf)<br>Video lecture to be added |
+| Asynchronous (Fully Online) Public Health Teaching/Training Project | Dec 13, 2026 | DrPH F19 | [FAQ handout (PDF)](async-training-faq-handout.pdf)<br>[Assessment (PDF)](async-training-assessment.pdf)<br>[Video lecture (YuJa)](https://unmc.yuja.com/V/Video?v=18123539&node=78659846&a=149944496) |
 
 ## Synchronous Training Presentation
 
